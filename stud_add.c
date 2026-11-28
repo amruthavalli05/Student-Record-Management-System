@@ -1,16 +1,4 @@
-/*Why do we create it?
 
-This module handles adding new student records.
-
-It should:
-- Allocate a new node using malloc().
-- Assign the smallest unused roll number.
-- Take student name and percentage.
-- Insert the node into the linked list.
-Why separate it?
-
-Adding a record is one independent operation, so we maintain its logic separately.
-*/
 #include "student.h"
 void add_student(SLL **ptr)
 {
