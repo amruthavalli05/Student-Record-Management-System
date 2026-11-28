@@ -1,4 +1,3 @@
-
 #include "student.h"
 void delete_student(SLL **ptr)
 {
