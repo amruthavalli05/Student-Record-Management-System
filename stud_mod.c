@@ -1,17 +1,3 @@
-/*Why do we create it?
-
-This module handles modifying existing student records.
-
-It should:
-- Search by roll number.
-- Search by name.
-- Search by percentage.
-- Allow updating name and percentage.
-- Keep the original roll number unchanged.
-Why separate it?
-
-Modification involves searching for the correct node and updating its data.*/
-
 #include "student.h"
 
 void modify_student(SLL *ptr)
