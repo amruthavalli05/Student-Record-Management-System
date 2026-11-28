@@ -1,4 +1,3 @@
-
 #include "student.h"
 
 void sort_students(SLL **ptr)
