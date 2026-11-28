@@ -1,15 +1,3 @@
-/*Why do we create it?
-
-This module handles file operations.
-
-It should:
-- Save the complete linked list into student.dat.
-- Load saved records when the application starts.
-- Handle the situation where the data file does not exist.
-Why separate it?
-
-We want student records to remain available even after closing the application.*/
-
 #include "student.h"
 
 void save_students(SLL *ptr)
