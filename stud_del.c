@@ -1,15 +1,4 @@
-/*Why do we create it?
 
-  This module handles deleting student records.
-
-  It should:
-  - Delete using roll number.
-  - Delete using name.
-  - Handle duplicate names.
-  - Free the deleted node's memory using free().
-  Why separate it?
-
-  Searching, unlinking and freeing nodes are deletion-related operations.*/
 #include "student.h"
 void delete_student(SLL **ptr)
 {
