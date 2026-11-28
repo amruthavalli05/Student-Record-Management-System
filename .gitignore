@@ -1,0 +1,11 @@
+# Object files
+*.o
+
+# Executable file
+student
+
+# Student data file
+student.dat
+
+# Precompiled header files
+*.gch
