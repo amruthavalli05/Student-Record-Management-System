@@ -1,37 +1,3 @@
-/*Why do we create it?
-
-  This is the starting point of our entire project.
-
-  It should handle:
-  - Main function.
-  - Displaying the menu.
-  - Taking the user's choice.
-  - Calling the appropriate functions.
-  - Loading previously saved records when the application starts.
-  Why is it important?
-
-  It controls the complete execution of the project.*/
-/*
-   We call load_students() because your project PDF requires the program to load previously saved student records automatically when it starts.
-
-   Imagine this situation:
-   1. You run the program today.
-   2. You add 3 student records.
-   3. You save them in student.dat.
-   4. You close the program.
-   5. Tomorrow, you run the program again.
-   Without load_students(), your linked list starts empty, and the previous records won't be available.
-
-   With load_students():
-   - It opens student.dat.
-   - Reads the saved student details.
-   - Creates linked-list nodes using malloc().
-   - Connects those nodes to the list.
-   - Updates head.
-   Why &head? Because the function needs to update the original head pointer in main().*/
-/*
-   save_students() = Linked list nunchi file loki data pampisthundi
-   load_students() = File nunchi linked list loki data thisukosthundi.*/
 #include "student.h"
 
 int main()
