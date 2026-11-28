@@ -1,15 +1,3 @@
-/*Why do we create it?
-
-This file acts as a common declaration file for all our C modules.
-
-It should contain:
-- Student structure definition.
-- Required header file declarations.
-- Function prototypes.
-- Common declarations such as the head pointer.
-Why is it important?
-
-Instead of writing the same structure and function declarations in every .c file, we can include this header wherever required.*/
 #ifndef STUDENT_H
 #define STUDENT_H
 #include<stdio.h>
